@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/bench/">
+    <Project Path="bench/IAFahim.DS.PersistentTreap.Bench/IAFahim.DS.PersistentTreap.Bench.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/IAFahim.DS.PersistentTreap/IAFahim.DS.PersistentTreap.csproj" />
+  </Folder>
+  <Folder Name="/test/">
+    <Project Path="test/IAFahim.DS.PersistentTreap.Tests/IAFahim.DS.PersistentTreap.Tests.csproj" />
+  </Folder>
+</Solution>
